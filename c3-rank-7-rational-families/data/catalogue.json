@@ -1,0 +1,180 @@
+{
+  "base": "Q(m)",
+  "generic_rank": 7,
+  "torsion": "Z/3Z",
+  "entries": [
+    {
+      "id": "G7-01",
+      "kind": "symmetric",
+      "key": [
+        0,
+        1,
+        3
+      ],
+      "map_proof": "proof/base_bounds/rank051.py",
+      "lower_proof": "proof/parent/certify.py",
+      "upper_proof": "proof/base_bounds/rank051.py"
+    },
+    {
+      "id": "G7-02",
+      "kind": "symmetric",
+      "key": [
+        0,
+        1,
+        5
+      ],
+      "map_proof": "proof/fifth_bounds/direct053.py",
+      "lower_proof": "proof/parent/certify.py",
+      "upper_proof": "proof/fifth_bounds/verify053.py"
+    },
+    {
+      "id": "G7-03",
+      "kind": "symmetric",
+      "key": [
+        0,
+        2,
+        3
+      ],
+      "map_proof": "proof/base_bounds/rank051.py",
+      "lower_proof": "proof/parent/certify.py",
+      "upper_proof": "proof/base_bounds/rank051.py"
+    },
+    {
+      "id": "G7-04",
+      "kind": "symmetric",
+      "key": [
+        0,
+        2,
+        5
+      ],
+      "map_proof": "proof/fifth_bounds/direct053.py",
+      "lower_proof": "proof/parent/certify.py",
+      "upper_proof": "proof/fifth_bounds/verify053.py"
+    },
+    {
+      "id": "G7-05",
+      "kind": "symmetric",
+      "key": [
+        1,
+        2,
+        3
+      ],
+      "map_proof": "proof/base_bounds/rank051.py",
+      "lower_proof": "proof/parent/certify.py",
+      "upper_proof": "proof/base_bounds/rank051.py"
+    },
+    {
+      "id": "G7-06",
+      "kind": "symmetric",
+      "key": [
+        1,
+        2,
+        5
+      ],
+      "map_proof": "proof/fifth_bounds/direct053.py",
+      "lower_proof": "proof/parent/certify.py",
+      "upper_proof": "proof/fifth_bounds/verify053.py"
+    },
+    {
+      "id": "G7-07",
+      "kind": "line-contact",
+      "key": [
+        0,
+        2,
+        3
+      ],
+      "map_proof": "proof/line_bounds/audit.py",
+      "lower_proof": "proof/line_bounds/anchor.py",
+      "upper_proof": "proof/line_bounds/dual.py"
+    },
+    {
+      "id": "G7-08",
+      "kind": "line-contact",
+      "key": [
+        0,
+        3,
+        3
+      ],
+      "map_proof": "proof/line_bounds/audit.py",
+      "lower_proof": "proof/line_bounds/anchor.py",
+      "upper_proof": "proof/line_bounds/dual.py"
+    },
+    {
+      "id": "G7-09",
+      "kind": "line-contact",
+      "key": [
+        0,
+        12,
+        3
+      ],
+      "map_proof": "proof/line_bounds/audit.py",
+      "lower_proof": "proof/line_bounds/anchor.py",
+      "upper_proof": "proof/line_bounds/dual.py"
+    },
+    {
+      "id": "G7-10",
+      "kind": "line-contact",
+      "key": [
+        0,
+        69,
+        3
+      ],
+      "map_proof": "proof/line_bounds/audit.py",
+      "lower_proof": "proof/line_bounds/anchor.py",
+      "upper_proof": "proof/line_bounds/dual.py"
+    },
+    {
+      "id": "G7-11",
+      "kind": "line-contact",
+      "key": [
+        0,
+        72,
+        3
+      ],
+      "map_proof": "proof/line_bounds/audit.py",
+      "lower_proof": "proof/line_bounds/anchor.py",
+      "upper_proof": "proof/line_bounds/dual.py"
+    },
+    {
+      "id": "G7-12",
+      "kind": "smooth-tangency",
+      "key": [
+        10,
+        23,
+        3
+      ],
+      "map_proof": "proof/base_bounds/rank051.py",
+      "lower_proof": "proof/tangency/catalogue.py",
+      "upper_proof": "proof/base_bounds/rank051.py"
+    },
+    {
+      "id": "G7-13",
+      "kind": "smooth-tangency",
+      "key": [
+        10,
+        37,
+        3
+      ],
+      "map_proof": "proof/base_bounds/rank051.py",
+      "lower_proof": "proof/tangency/catalogue.py",
+      "upper_proof": "proof/base_bounds/rank051.py"
+    },
+    {
+      "id": "G7-14",
+      "kind": "smooth-tangency",
+      "key": [
+        23,
+        37,
+        3
+      ],
+      "map_proof": "proof/base_bounds/rank051.py",
+      "lower_proof": "proof/tangency/catalogue.py",
+      "upper_proof": "proof/base_bounds/rank051.py"
+    }
+  ],
+  "known_equivalent_ids": [
+    "G7-02",
+    "G7-04",
+    "G7-06"
+  ]
+}

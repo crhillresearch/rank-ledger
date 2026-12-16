@@ -8,6 +8,7 @@ Most of this work begins in [Rank Hunter](https://github.com/crhillresearch/rank
 
 | Entry | Result | Materials |
 | --- | --- | --- |
+| [Rational C3 families of generic rank seven](c3-rank-7-rational-families/) | Fourteen one-parameter rational families with exact generic rank 7 and exact C3 torsion. Three are known to be equivalent. | Proof, source snapshot, catalogue, verifier |
 | [From 17 to 19](rank-19-genus-one-base-change/) | Two quadratic covers add two sections over a genus-one base, giving infinitely many rational curves of rank at least 19. | Proof, exact data, verifier; paper: [HTML](https://hillaxiom.com/papers/k3-19-sections.html) · [PDF](https://hillaxiom.com/pdf/k3-19-sections.pdf) |
 | [Two generic families of rank at least 18 with trivial torsion](generic-rank18-trivial-torsion/) | Two rational quadratic base changes of a rank-17 elliptic K3 fibration each yield 18 sections over Q(u); the parent fibration is compared with Elkies's 2026 example. | Proof, exact data, structural checks, SageMath verifier, comparison |
 | [C2 family of rank at least 11](c2-rank-11-genus-one-family/) | Two quadratic covers add sections over a genus-one base, giving rank at least 11 with C2 torsion. | Proof, exact data, certificate, SageMath verifier |
