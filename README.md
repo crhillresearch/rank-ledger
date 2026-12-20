@@ -8,7 +8,6 @@ Most of this work begins in [Rank Hunter](https://github.com/crhillresearch/rank
 
 | Entry | Date added | Result | Materials |
 | --- | --- | --- | --- |
-| [Rational C2 family of exact generic rank 11](c2-rank-11-rational-family/) | 2026-12-19 | A rational quadratic base change of the rank-nine Elkies–Klagsbrun K3 family adds two independent sections, giving exact rank 11 over Q(s) and exact C2 torsion. | Proof, exact data, descent certificates, verifier |
 | [Seven C2 families of rank at least 12](c2-rank-12-genus-one-families/) | 2026-12-19 | Seven positive-rank genus-one bases with exact function-field rank 12 and exact C2 torsion. | Proof, exact data, descent certificates, verifier |
 | [Rational C3 families of generic rank seven](c3-rank-7-rational-families/) | 2026-12-16 | Fourteen one-parameter rational families with exact generic rank 7 and exact C3 torsion. Three are known to be equivalent. | Proof, source snapshot, catalogue, verifier |
 | [Two generic families of rank at least 18 with trivial torsion](generic-rank18-trivial-torsion/) | 2026-11-11 | Two rational quadratic base changes of a rank-17 elliptic K3 fibration each yield 18 sections over Q(u); the parent fibration is compared with Elkies's 2026 example. | Proof, exact data, structural checks, SageMath verifier, comparison |
