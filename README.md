@@ -3,12 +3,9 @@
 Rank Ledger is where I publish my results on high-rank elliptic curves in a form others can verify.
 
 ## Entries
-<strong>Latest Discoveries</strong>
 
 | Entry | Date | Result |
 | --- | --- | --- |
-
----
 
 <details>
   <summary><strong>2026</strong> · 7 entries</summary>
@@ -24,4 +21,26 @@ Rank Ledger is where I publish my results on high-rank elliptic curves in a form
   | [From 17 to 19](rank-19-genus-one-base-change/) | 2026-10-24 | Two quadratic covers add two sections over a genus-one base, giving infinitely many rational curves of rank at least 19. | Proof, exact data, verifier; paper: [HTML](https://hillaxiom.com/papers/k3-19-sections.html) · [PDF](https://hillaxiom.com/pdf/k3-19-sections.pdf) |
 </details>
 
-For individual curve entries see my [Elliptic Curve Rank Leaderboard](https://elliptic-rank.icarm.cloud/user/20) profile.
+## Records
+
+My constructions that actively appear on Andrej Dujella’s [elliptic-curve rank table](https://web.math.pmf.unizg.hr/~duje/tors/tors.html) and [generic torsion tables](https://web.math.pmf.unizg.hr/~duje/tors/generic.html).
+
+| <i>T</i> | <i>B</i>(<i>T</i>)>=	| <i>G</i>(<i>T</i>)>= | <i>C</i>(<i>T</i>)>= |
+| --- | --- | --- | --- |
+| 0 | | | |
+| ℤ/2ℤ | | | [12](https://github.com/crhillresearch/rank-ledger/tree/main/c2-rank-12-genus-one-families) |
+| ℤ/3ℤ | | | |
+| ℤ/4ℤ | | | |
+| ℤ/5ℤ | | | |
+| ℤ/6ℤ | | | |
+| ℤ/7ℤ | | | |
+| ℤ/8ℤ | | | |
+| ℤ/9ℤ | | | |
+| ℤ/10ℤ | | | |
+| ℤ/12ℤ | | | |
+| ℤ/2ℤ × ℤ/2ℤ | | | |
+| ℤ/2ℤ × ℤ/4ℤ | | | |
+| ℤ/2ℤ × ℤ/6ℤ | | | |
+| ℤ/2ℤ × ℤ/8ℤ | | | |
+
+For other individual curve entries see my [Elliptic Curve Rank Leaderboard](https://elliptic-rank.icarm.cloud/user/20) profile.
