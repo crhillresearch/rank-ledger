@@ -24,26 +24,4 @@ Rank Ledger is where I publish my results on high-rank elliptic curves.
   | 2026-10-24 | [From 17 to 19](rank-19-genus-one-base-change/) | Two quadratic covers add two sections over a genus-one base, giving infinitely many rational curves of rank at least 19. |
 </details>
 
-## Records
-
-Rank records currently held by constructions in this ledger.
-
-| Torsion | Generic ≥ | Infinite ≥ |
-| --- | :---: | :---: |
-| 0 | | |
-| ℤ/2ℤ | | [12](c2-rank-12-genus-one-families/) |
-| ℤ/3ℤ | | |
-| ℤ/4ℤ | | |
-| ℤ/5ℤ | | |
-| ℤ/6ℤ | | |
-| ℤ/7ℤ | | |
-| ℤ/8ℤ | | |
-| ℤ/9ℤ | | |
-| ℤ/10ℤ | | |
-| ℤ/12ℤ | | |
-| ℤ/2ℤ × ℤ/2ℤ | | |
-| ℤ/2ℤ × ℤ/4ℤ | | |
-| ℤ/2ℤ × ℤ/6ℤ | | |
-| ℤ/2ℤ × ℤ/8ℤ | | |
-
-For individual curve entries, see my [Elliptic Curve Rank Leaderboard profile](https://elliptic-rank.icarm.cloud/user/20).
+For individual curve entries, see my [Elliptic Curve Rank Leaderboard](https://elliptic-rank.icarm.cloud/user/20) profile.
